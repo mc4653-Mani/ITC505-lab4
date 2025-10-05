@@ -1,0 +1,138 @@
+/* ===============================
+   General Page Style
+   =============================== */
+body {
+  font-family: "Merriweather", serif;
+  background-color: #fff7f9; /* soft rose background */
+  color: #2d1b1b; /* dark maroon text */
+  width: 70%;
+  margin: 50px auto;
+  line-height: 1.8;
+  letter-spacing: 0.3px;
+}
+
+/* ===============================
+   Header
+   =============================== */
+header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding-bottom: 15px;
+  border-bottom: 3px double #facc15; /* gold double line */
+}
+
+h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.6em;
+  color: #b91c1c; /* deep rose red */
+  letter-spacing: 1px;
+  margin-bottom: 0.2em;
+}
+
+h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.8em;
+  color: #7f1d1d; /* darker maroon */
+  border-bottom: 2px solid #facc15; /* gold accent line */
+  padding-bottom: 5px;
+  margin-top: 1.5em;
+}
+
+/* ===============================
+   Paragraphs
+   =============================== */
+p {
+  font-size: 1.1em;
+  text-align: justify;
+  margin-bottom: 1em;
+}
+
+/* ===============================
+   Emphasis & Inline Elements
+   =============================== */
+strong {
+  color: #9f1239; /* red wine color for speaker names */
+  font-weight: bold;
+}
+
+em {
+  color: #6b7280; /* muted gray for stage directions */
+  font-style: italic;
+}
+
+/* ===============================
+   Scene Sections
+   =============================== */
+section {
+  background-color: #fff0f2; /* lighter rose box for dialogue */
+  border-left: 5px solid #facc15; /* gold accent border */
+  padding: 18px 25px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+section:hover {
+  transform: scale(1.01);
+  box-shadow: 3px 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* ===============================
+   Works Cited Section
+   =============================== */
+ul {
+  background-color: #fff0f2;
+  padding: 15px 25px;
+  border-radius: 10px;
+  border: 1px solid #facc15;
+  list-style-type: square;
+}
+
+ul li {
+  margin-bottom: 8px;
+  font-size: 1.05em;
+}
+
+/* ===============================
+   Addendum Section
+   =============================== */
+article h3 {
+  color: #9f1239;
+  margin-top: 25px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+article p strong {
+  color: #b91c1c;
+}
+
+/* ===============================
+   Footer
+   =============================== */
+footer {
+  text-align: center;
+  font-size: 0.9em;
+  margin-top: 50px;
+  color: #7f1d1d;
+  border-top: 1px solid #facc15;
+  padding-top: 10px;
+  background-color: #fff0f2;
+  border-radius: 8px;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* ===============================
+   Links (optional for citations)
+   =============================== */
+a {
+  color: #b91c1c;
+  text-decoration: none;
+  border-bottom: 1px dotted #facc15;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: #7f1d1d;
+}
